@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>跑冒滴漏督查 · 自查与异常提报指导手册</title><meta name="description" content="车辆硬件、点位及作业费用自查与人员作业及费用异常提报分析操作步骤指导手册">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<style>
+:root{--bg:#f5f7fa;--card:#fff;--ink:#16233b;--muted:#64748b;--line:#e2e8f0;--brand:#0f4c81;--brand2:#0d7a7a;--accent:#f59e0b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif}
+a{color:inherit;text-decoration:none}.layout{display:grid;grid-template-columns:268px minmax(0,1fr);min-height:100vh}
+.sidebar{position:sticky;top:0;height:100vh;overflow:auto;background:#0f2340;color:#dbe7f5;padding:26px 18px}
+.brand{display:flex;gap:10px;align-items:center;margin-bottom:22px}.brand-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#0d7a7a,#0f4c81);display:grid;place-items:center;font-weight:800;font-size:18px;color:#fff}
+.brand b{display:block;font-size:16px;color:#fff}.brand small{color:#9db5d3;font-size:12px}
+.search{width:100%;padding:10px 12px;border-radius:8px;border:1px solid #334a6b;background:#152f52;color:#fff;outline:none;margin-bottom:18px}.search::placeholder{color:#8ea8c8}
+.toc-title{font-size:11px;letter-spacing:.12em;color:#7f9bc0;margin:18px 0 8px;padding-left:8px}
+.toc-link{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:8px;color:#dbe7f5;font-size:13.5px;line-height:1.4}
+.toc-link:hover{background:#1c3a61;color:#fff}.toc-link.active{background:#0d7a7a;color:#fff}.toc-num{font:11px ui-monospace,monospace;color:#8fb0d4}.toc-link.active .toc-num{color:#d7f5f5}
+.main{min-width:0}.hero{background:linear-gradient(120deg,#0f4c81,#0d7a7a);color:#fff;padding:46px 52px 40px}
+.hero .eyebrow{font-size:12px;letter-spacing:.18em;opacity:.8}.hero h1{margin:10px 0 8px;font-size:34px;line-height:1.25}.hero p{margin:0;max-width:760px;opacity:.9}
+.stats{display:flex;gap:30px;margin-top:24px;flex-wrap:wrap}.stat b{display:block;font-size:24px}.stat span{font-size:12px;opacity:.8}
+.content{padding:30px 52px 70px;max-width:1120px}.part-head{display:flex;align-items:center;gap:14px;margin:26px 0 14px}
+.part-head .num{width:34px;height:34px;border-radius:9px;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.part-head h2{font-size:21px;margin:0}.part-head .line{flex:1;height:1px;background:var(--line)}
+.chapter{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:16px;overflow:hidden;box-shadow:0 2px 10px rgba(15,35,64,.04)}
+.chapter-head{padding:16px 20px;border-bottom:1px solid var(--line);background:#fbfcfe;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.chapter-head h3{margin:0;font-size:16px}.orig{font-size:12px;color:var(--muted)}
+.badge{margin-left:auto;background:#fff5e6;color:#a8600a;border:1px solid #fcd9a4;border-radius:20px;padding:2px 10px;font-size:11px;white-space:nowrap}
+.steps{padding:18px 20px 22px}.step{position:relative;padding-left:22px;margin-bottom:16px}.step:before{content:"";position:absolute;left:6px;top:11px;width:7px;height:7px;border-radius:50%;background:var(--brand2)}
+.step>p{margin:0 0 10px}.note{margin:0 0 16px;padding:12px 14px;background:#eef6ff;border-left:3px solid var(--brand);border-radius:0 6px 6px 0;color:#334a6b}
+.code{background:#0f2340;color:#d7e8ff;padding:12px 14px;border-radius:8px;overflow:auto;font:12px/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;word-break:break-all}
+.shot{margin:8px 0 12px}.shot img{display:block;max-width:100%;border:1px solid var(--line);border-radius:8px;cursor:zoom-in;background:#fff}
+.shot figcaption{font-size:11px;color:var(--muted);margin-top:4px}
+.empty{display:none;padding:30px;text-align:center;color:var(--muted)}
+.foot{padding:20px 52px 40px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}
+#lightbox{position:fixed;inset:0;background:rgba(6,14,28,.9);display:none;align-items:center;justify-content:center;z-index:99;padding:30px;cursor:zoom-out}
+#lightbox img{max-width:100%;max-height:100%;border-radius:6px;background:#fff}
+@media(max-width:860px){.layout{grid-template-columns:1fr}.sidebar{position:static;height:auto;padding:18px}.toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:4px}.hero,.content,.foot{padding-left:20px;padding-right:20px}.hero h1{font-size:27px}}
+@media print{.sidebar,.search,#lightbox,.foot{display:none!important}.layout{display:block}.hero{background:#fff;color:#000;padding:0 0 20px}.hero p{color:#333}.content{padding:0}.chapter{break-inside:avoid;box-shadow:none}.shot img{max-width:80%}}
+</style></head><body>
+<div class="layout">
+<aside class="sidebar"><div class="brand"><div class="brand-mark">手</div><div><b>运营自查指导手册</b><small>跑冒滴漏督查 · 操作指引</small></div></div>
+<input id="search" class="search" type="search" placeholder="搜索检查项、关键词…">
+<nav class="toc"><div class="toc-title">第一篇 · 车辆自查</div><a href="#v-intro" class="toc-link"><span class="toc-num">01</span>车辆点检内容与操作步骤解析</a>
+<a href="#v-1" class="toc-link"><span class="toc-num">02</span>设备运营点检自查</a>
+<a href="#v-2" class="toc-link"><span class="toc-num">03</span>项目点位收集摸排</a>
+<a href="#v-3" class="toc-link"><span class="toc-num">04</span>车辆作业及维保数据分析</a><div class="toc-title">第二篇 · 人员提报分析</div><a href="#p-1" class="toc-link"><span class="toc-num">01</span>加班费排名分析</a>
+<a href="#p-2" class="toc-link"><span class="toc-num">02</span>临时加班合规性检查</a>
+<a href="#p-3" class="toc-link"><span class="toc-num">03</span>加班时长与打卡不符</a>
+<a href="#p-4" class="toc-link"><span class="toc-num">04</span>高标准浮薪发放合理性审查</a>
+<a href="#p-5" class="toc-link"><span class="toc-num">05</span>作业时长不足6小时</a>
+<a href="#p-6" class="toc-link"><span class="toc-num">06</span>线上排班执行情况（应排未排）</a></nav></aside>
+<main class="main"><header class="hero"><div class="eyebrow">OPERATION SELF-CHECK MANUAL</div><h1>自查与异常提报指导手册</h1>
+<p>整合车辆硬件、点位及作业费用自查，以及人员作业与费用异常提报分析两套操作流程，按原文步骤与编号呈现，配套 44 张系统界面截图。</p>
+<div class="stats"><div class="stat"><b>2</b><span>操作篇章</span></div><div class="stat"><b>14</b><span>检查事项</span></div><div class="stat"><b>44</b><span>操作截图</span></div></div></header>
+<div class="content">
+<div class="part"><div class="part-head"><span class="num">01</span><h2>第一篇 · 车辆硬件、点位及作业费用自查</h2><span class="line"></span></div><section class="chapter" id="v-intro" data-search="车辆点检内容与操作步骤解析 一、车辆点检内容：二、点检操作步骤解析："><div class="chapter-head"><h3>车辆点检内容与操作步骤解析</h3><span class="orig">一、车辆点检内容：二、点检操作步骤解析：</span></div><div class="steps"><p class="note">一、车辆点检内容：二、点检操作步骤解析：</p><figure class="shot"><img src="assets/img/v01.png" alt="操作步骤截图 v01" loading="lazy" data-zoom="assets/img/v01.png"><figcaption>操作步骤截图 · v01</figcaption></figure></div></section>
+<section class="chapter" id="v-1" data-search="设备运营点检自查 1、设备运营点检自查："><div class="chapter-head"><h3>设备运营点检自查</h3><span class="orig">1、设备运营点检自查：</span></div><div class="steps"><div class="step"><p>a、“扫码上车使用情况点检表”（频次：1周/次）</p><figure class="shot"><img src="assets/img/v02.png" alt="操作步骤截图 v02" loading="lazy" data-zoom="assets/img/v02.png"><figcaption>操作步骤截图 · v02</figcaption></figure></div>
+<div class="step"><p>取数路径：ICS车辆管理-综合管理-出交车点检-出交车点检分析报表，填写对应的使用项目与时间段，点搜索即可查询到具体数据，填写进表格中即可（可导出明细查询到具体车辆的点检情况）。</p><figure class="shot"><img src="assets/img/v03.png" alt="操作步骤截图 v03" loading="lazy" data-zoom="assets/img/v03.png"><figcaption>操作步骤截图 · v03</figcaption></figure>
+<figure class="shot"><img src="assets/img/v04.png" alt="操作步骤截图 v04" loading="lazy" data-zoom="assets/img/v04.png"><figcaption>操作步骤截图 · v04</figcaption></figure></div>
+<div class="step"><p>b、车载设备运行点检自查点检表（频次：1周/次）</p><figure class="shot"><img src="assets/img/v05.png" alt="操作步骤截图 v05" loading="lazy" data-zoom="assets/img/v05.png"><figcaption>操作步骤截图 · v05</figcaption></figure></div>
+<div class="step"><p>取数路径:线下收集司机出、交车点检及车辆使用、运行过程中发现的有关GPS、车载视频监控、车辆仪表异常信息，汇总填写进表格，对接相应的归口部门进行维修、整改，并将修复后的图片反馈在表格中。</p></div></div></section>
+<section class="chapter" id="v-2" data-search="项目点位收集摸排 2、项目点位收集摸排"><div class="chapter-head"><h3>项目点位收集摸排</h3><span class="orig">2、项目点位收集摸排</span></div><div class="steps"><div class="step"><p>2、项目点位收集摸排：a、“项目收集点位摸排表”:（频次：1月/次）</p><figure class="shot"><img src="assets/img/v06.png" alt="操作步骤截图 v06" loading="lazy" data-zoom="assets/img/v06.png"><figcaption>操作步骤截图 · v06</figcaption></figure></div>
+<div class="step"><p>取数路径：由项目指定专人组织按排级、班级现场摸排收集“营业内、营业外、其他”点位数量汇总填报在表格内，针对“其他”做特别说明与管控措施落地</p></div></div></section>
+<section class="chapter" id="v-3" data-search="车辆作业及维保数据分析 车辆作业及维保数据分析（频次：1周/次）"><div class="chapter-head"><h3>车辆作业及维保数据分析</h3><span class="orig">车辆作业及维保数据分析（频次：1周/次）</span><span class="badge">频次 1周/次</span></div><div class="steps"><div class="step"><p>车辆作业及维保数据分析（频次：1周/次）：a、“XX年XX月车辆百公里油耗排名”（频次：1周/次）:</p><figure class="shot"><img src="assets/img/v07.png" alt="操作步骤截图 v07" loading="lazy" data-zoom="assets/img/v07.png"><figcaption>操作步骤截图 · v07</figcaption></figure></div>
+<div class="step"><p>取数路径：ICS车辆管理-能耗管理-油耗分析-选择对应的项目及加油统计时间段-点导出，基于导出的数据按照表格模板将内容填写进去，以平均油耗数据为基础按照同类型、同吨位车辆筛选表格进行汇总排名，针对高油耗前3台车辆查实原因制定改善措施。</p></div>
+<div class="step"><p>b、“XX年XX月车辆百公里电耗排名”（频次：1周/次）:</p><figure class="shot"><img src="assets/img/v08.png" alt="操作步骤截图 v08" loading="lazy" data-zoom="assets/img/v08.png"><figcaption>操作步骤截图 · v08</figcaption></figure>
+<figure class="shot"><img src="assets/img/v09.png" alt="操作步骤截图 v09" loading="lazy" data-zoom="assets/img/v09.png"><figcaption>操作步骤截图 · v09</figcaption></figure></div>
+<div class="step"><p>取数路径：ICS车辆管理-能耗管理-用电管理-用电导入-选择对应的项目及充电日期-点导出，基于导出的数据按照表格模板将内容填写进去，以平均耗电量数据为基础按照同类型、同吨位车辆筛选表格进行油耗汇总排名，针对高电耗的前3台车辆查实原因制定改善措施。</p></div>
+<div class="step"><p>c、“XX年XX月单台车辆充电统计表”（频次：1月/次）:</p><figure class="shot"><img src="assets/img/v10.png" alt="操作步骤截图 v10" loading="lazy" data-zoom="assets/img/v10.png"><figcaption>操作步骤截图 · v10</figcaption></figure></div>
+<div class="step"><p>取数路径：ICS车辆管理-能耗管理-用电管理-用电导入-选择对应的项目及充电日期-点导出，基于导出的数据按照表格模板将内容填写进去，分析每台车的“尖、峰、平、谷”充电时间段占比，基于数据规范车辆充电时段选择。</p></div>
+<div class="step"><p>d、“(XX月)月度车辆维保排名”:（频次：1月/次）:</p></div>
+<div class="step"><p>取数路径：ICS车辆管理-维保管理-维保统计-单资产维保明细表-选择对应的统计时间、项目、（车辆）导出数据，基于导出的数据按照表格模板将内容填写进去，以百公里月均维修金额为基础按照同类型、同吨位车辆筛选表格进行汇总排名，针对高费用（高频次）的前3台车辆分析原因并制定改善措施。</p><figure class="shot"><img src="assets/img/v11.png" alt="操作步骤截图 v11" loading="lazy" data-zoom="assets/img/v11.png"><figcaption>操作步骤截图 · v11</figcaption></figure>
+<figure class="shot"><img src="assets/img/v12.png" alt="操作步骤截图 v12" loading="lazy" data-zoom="assets/img/v12.png"><figcaption>操作步骤截图 · v12</figcaption></figure>
+<figure class="shot"><img src="assets/img/v13.png" alt="操作步骤截图 v13" loading="lazy" data-zoom="assets/img/v13.png"><figcaption>操作步骤截图 · v13</figcaption></figure></div>
+<div class="step"><p>e、“XX年XX月车辆作业量排名”（频次：1月/次）：取数路径：ICS车辆管理-综合管理-数智分析-车辆每日统计-选择对应的项目、车型分组、统计周期及时间段导出数据，基于导出的数据按照表格模板将内容填写进去，按照同类型、同吨位车辆筛选表格进行汇总排名（以优先按作业里程统计排名，不便于按作业里程统计排名的，按作业时长排名）针对作业量最少的3台车辆分析原因并制定改善措施。</p><figure class="shot"><img src="assets/img/v14.png" alt="操作步骤截图 v14" loading="lazy" data-zoom="assets/img/v14.png"><figcaption>操作步骤截图 · v14</figcaption></figure>
+<figure class="shot"><img src="assets/img/v15.png" alt="操作步骤截图 v15" loading="lazy" data-zoom="assets/img/v15.png"><figcaption>操作步骤截图 · v15</figcaption></figure>
+<figure class="shot"><img src="assets/img/v16.png" alt="操作步骤截图 v16" loading="lazy" data-zoom="assets/img/v16.png"><figcaption>操作步骤截图 · v16</figcaption></figure></div></div></section></div>
+<div class="part"><div class="part-head"><span class="num">02</span><h2>第二篇 · 人员作业及费用异常提报分析</h2><span class="line"></span></div><section class="chapter" id="p-1" data-search="加班费排名分析 一、人力成本自查-检查事项1：加班费排名分析"><div class="chapter-head"><h3>加班费排名分析</h3><span class="orig">一、人力成本自查-检查事项1：加班费排名分析</span></div><div class="steps"><div class="step"><p>1、路径：人员管理-考勤管理-点到加班记录。</p><figure class="shot"><img src="assets/img/p01.png" alt="操作步骤截图 p01" loading="lazy" data-zoom="assets/img/p01.png"><figcaption>操作步骤截图 · p01</figcaption></figure></div>
+<div class="step"><p>2、点到加班统计页面，输入筛选条件，点击导出，导出以项目个人为维度加班费</p><figure class="shot"><img src="assets/img/p02.png" alt="操作步骤截图 p02" loading="lazy" data-zoom="assets/img/p02.png"><figcaption>操作步骤截图 · p02</figcaption></figure></div>
+<div class="step"><p>3、选中所有单元格、插入数据透视表，行设置为：加班人员、班组名称；求和项:加班费合计，按个人总加班费降序排列，找出前20员工。</p><figure class="shot"><img src="assets/img/p03.png" alt="操作步骤截图 p03" loading="lazy" data-zoom="assets/img/p03.png"><figcaption>操作步骤截图 · p03</figcaption></figure></div>
+<div class="step"><p>4、选中所有单元格、插入数据透视表，行设置：组织机构；计数项:工号/平均值:加班费合计，筛选器设置为“加班费合计”不等于0的员工，计算班组平均加班费及项目平均加班费。</p><figure class="shot"><img src="assets/img/p04.png" alt="操作步骤截图 p04" loading="lazy" data-zoom="assets/img/p04.png"><figcaption>操作步骤截图 · p04</figcaption></figure></div>
+<div class="step"><p>5、将个人加班费前20人名单复制到模版表中，将班组平均加班费用Vlookup函数匹配进去，项目平均加班费填入</p><figure class="shot"><img src="assets/img/p05.png" alt="操作步骤截图 p05" loading="lazy" data-zoom="assets/img/p05.png"><figcaption>操作步骤截图 · p05</figcaption></figure></div>
+<div class="step"><p>6、按人排查加班费高的原因，评判费用的合理性，填写进入加班费高原因说明及处理情况列中。</p><figure class="shot"><img src="assets/img/p06.png" alt="操作步骤截图 p06" loading="lazy" data-zoom="assets/img/p06.png"><figcaption>操作步骤截图 · p06</figcaption></figure></div></div></section>
+<section class="chapter" id="p-2" data-search="临时加班合规性检查 二、人力成本自查-检查事项2：临时加班合规性检查"><div class="chapter-head"><h3>临时加班合规性检查</h3><span class="orig">二、人力成本自查-检查事项2：临时加班合规性检查</span></div><div class="steps"><div class="step"><p>1、路径：人员管理-考勤管理-点到加班记录-点到加班统计，选择筛选数据范围，点击导出。</p><figure class="shot"><img src="assets/img/p07.png" alt="操作步骤截图 p07" loading="lazy" data-zoom="assets/img/p07.png"><figcaption>操作步骤截图 · p07</figcaption></figure></div>
+<div class="step"><p>2、根据加班起止时间定位异常记录。</p><figure class="shot"><img src="assets/img/p08.png" alt="操作步骤截图 p08" loading="lazy" data-zoom="assets/img/p08.png"><figcaption>操作步骤截图 · p08</figcaption></figure></div>
+<div class="step"><p>3、导出项目对应月份排班表</p><figure class="shot"><img src="assets/img/p09.png" alt="操作步骤截图 p09" loading="lazy" data-zoom="assets/img/p09.png"><figcaption>操作步骤截图 · p09</figcaption></figure></div>
+<div class="step"><p>4、在加班表加班起止时间后增加1列，为排班时间，利用Index+Match函数，将加班人员该天的排班时间引用过来</p></div>
+<pre class="code">=INDEX('[人员排班表-按人员-2026-05-13 14_18_06.xlsx]导出人员排班表-按人员'!$1:$1048576,MATCH(E2,'[人员排班表-按人员-2026-05-13 14_18_06.xlsx]导出人员排班表-按人员'!$C:$C,0),MATCH(F2,'[人员排班表-按人员-2026-05-13 14_18_06.xlsx]导出人员排班表-按人员'!$1:$1,0))；注意时间格式要保持一致</pre><figure class="shot"><img src="assets/img/p10.png" alt="操作步骤截图 p10" loading="lazy" data-zoom="assets/img/p10.png"><figcaption>操作步骤截图 · p10</figcaption></figure>
+<div class="step"><p>5、对比加班起止时间与排班时间，有时间重叠的为异常记录，计算加班时长及重叠度，并核查原因，并记录处理措施</p><figure class="shot"><img src="assets/img/p11.png" alt="操作步骤截图 p11" loading="lazy" data-zoom="assets/img/p11.png"><figcaption>操作步骤截图 · p11</figcaption></figure></div></div></section>
+<section class="chapter" id="p-3" data-search="加班时长与打卡不符 三、人力成本自查-检查事项3：加班申报时长与实际打卡时长不符"><div class="chapter-head"><h3>加班时长与打卡不符</h3><span class="orig">三、人力成本自查-检查事项3：加班申报时长与实际打卡时长不符</span></div><div class="steps"><div class="step"><p>路径：人员管理-考勤管理-点到加班记录，</p></div>
+<div class="step"><p>对比加班提报记录中加班起止时间与员工打卡照片时间。核查出员工打卡时间与加班起止时间有差异的员工（打卡照片时间要求：加班开始时间前30分钟，后10分钟；加班结束时间前10分钟，后30分钟）。</p><figure class="shot"><img src="assets/img/p12.png" alt="操作步骤截图 p12" loading="lazy" data-zoom="assets/img/p12.png"><figcaption>操作步骤截图 · p12</figcaption></figure>
+<figure class="shot"><img src="assets/img/p13.png" alt="操作步骤截图 p13" loading="lazy" data-zoom="assets/img/p13.png"><figcaption>操作步骤截图 · p13</figcaption></figure></div>
+<div class="step"><p>3、将异常记录填入模版表中，并判断是否可以虚报及填写相应处理措施。</p><figure class="shot"><img src="assets/img/p14.png" alt="操作步骤截图 p14" loading="lazy" data-zoom="assets/img/p14.png"><figcaption>操作步骤截图 · p14</figcaption></figure></div></div></section>
+<section class="chapter" id="p-4" data-search="高标准浮薪发放合理性审查 四、人力成本自查-检查事项4：高标准浮薪发放合理性审查（按月统计）"><div class="chapter-head"><h3>高标准浮薪发放合理性审查</h3><span class="orig">四、人力成本自查-检查事项4：高标准浮薪发放合理性审查（按月统计）</span></div><div class="steps"><div class="step"><p>1、路径：人员管理--薪酬费用—薪资结算—薪资核算，导出最新核算月份薪资核算表</p><figure class="shot"><img src="assets/img/p15.png" alt="操作步骤截图 p15" loading="lazy" data-zoom="assets/img/p15.png"><figcaption>操作步骤截图 · p15</figcaption></figure></div>
+<div class="step"><p>2、增加浮薪和、浮薪在薪资中占比2列。浮薪和=岗位津贴+加班费+月度正激励+固定定岗费+临时定岗费；浮薪在薪资中占比=浮薪和/应发合计，占比超过50%的定位为异常记录。</p><figure class="shot"><img src="assets/img/p16.png" alt="操作步骤截图 p16" loading="lazy" data-zoom="assets/img/p16.png"><figcaption>操作步骤截图 · p16</figcaption></figure></div>
+<div class="step"><p>3、将异常记录填入模版表中，超过50%的人员说明浮薪单项或多项和很高（如顶岗费、作业绩效等），需要项目核查项目人员薪资费用的合理性及工作安排的合理性，将原因和处理措施填入表格中。</p><figure class="shot"><img src="assets/img/p17.png" alt="操作步骤截图 p17" loading="lazy" data-zoom="assets/img/p17.png"><figcaption>操作步骤截图 · p17</figcaption></figure></div></div></section>
+<section class="chapter" id="p-5" data-search="作业时长不足6小时 五、作业排班自查表-检查项1：作业时长不足6小时的员工"><div class="chapter-head"><h3>作业时长不足6小时</h3><span class="orig">五、作业排班自查表-检查项1：作业时长不足6小时的员工</span></div><div class="steps"><div class="step"><p>有配置工卡或已配置保活项目，路径：人员管理-作业排班-作业分析，选择时间范围，点击导出。</p><figure class="shot"><img src="assets/img/p18.png" alt="操作步骤截图 p18" loading="lazy" data-zoom="assets/img/p18.png"><figcaption>操作步骤截图 · p18</figcaption></figure></div>
+<div class="step"><p>2、将导出表数值改为数字格式，插入数据透视表，行设置为作业人员，数值：有效作业时间平均值、作业人员计数，有效作业时长筛选项，筛选＜6小时的记录</p><figure class="shot"><img src="assets/img/p19.png" alt="操作步骤截图 p19" loading="lazy" data-zoom="assets/img/p19.png"><figcaption>操作步骤截图 · p19</figcaption></figure></div>
+<p class="note">Ps:各个项目情况不同，如果员工在班组范围内机动性很强，也可采用班组内时长作为数据指标。</p>
+<div class="step"><p>3、没有配置工卡或未配置保活项目，暂时以打卡时长为依据，要求打卡时长不低于8小时。路径：人员管理-考勤管理-每日考勤统计，选择时间范围，点击导出，导出记录中下载文件。</p><figure class="shot"><img src="assets/img/p20.png" alt="操作步骤截图 p20" loading="lazy" data-zoom="assets/img/p20.png"><figcaption>操作步骤截图 · p20</figcaption></figure></div>
+<div class="step"><p>4、插入数据透视表，行标签设置为：姓名，值为打卡时长平均值，工号计数项，筛选项为考勤状态过滤掉全天请假、全天休息、缺补卡的状态，</p><figure class="shot"><img src="assets/img/p21.png" alt="操作步骤截图 p21" loading="lazy" data-zoom="assets/img/p21.png"><figcaption>操作步骤截图 · p21</figcaption></figure></div>
+<div class="step"><p>5、将异常记录填入模版表中，说明原因并填写相应处理措施。</p><figure class="shot"><img src="assets/img/p22.png" alt="操作步骤截图 p22" loading="lazy" data-zoom="assets/img/p22.png"><figcaption>操作步骤截图 · p22</figcaption></figure></div></div></section>
+<section class="chapter" id="p-6" data-search="线上排班执行情况（应排未排） 七、作业排班自查表-检查项2：线上排班执行情况（应排未排）"><div class="chapter-head"><h3>线上排班执行情况（应排未排）</h3><span class="orig">七、作业排班自查表-检查项2：线上排班执行情况（应排未排）</span></div><div class="steps"><div class="step"><p>1、路径：人员管理-员工信息-人事档案，导出在职人员工号、姓名、岗位、组织路径，所属项目。</p><figure class="shot"><img src="assets/img/p23.png" alt="操作步骤截图 p23" loading="lazy" data-zoom="assets/img/p23.png"><figcaption>操作步骤截图 · p23</figcaption></figure></div>
+<div class="step"><p>2、导出表“组织路径”列后加入空白列，命名为所属组织，将空白列属性改成常规后，利用公式“TRIM(MID(SUBSTITUTE($C2,"-",REPT(" ",100)),(n-1)*100+1,100)) ”获取排级组织，利用“ TRIM(RIGHT(SUBSTITUTE(G2,"-",REPT(" ",100)),100))”获取所属组织。</p><figure class="shot"><img src="assets/img/p24.png" alt="操作步骤截图 p24" loading="lazy" data-zoom="assets/img/p24.png"><figcaption>操作步骤截图 · p24</figcaption></figure></div>
+<div class="step"><p>3、路径：人员管理-作业排班-月度排班记录-人员视角，导出人员网格数据</p><figure class="shot"><img src="assets/img/p25.png" alt="操作步骤截图 p25" loading="lazy" data-zoom="assets/img/p25.png"><figcaption>操作步骤截图 · p25</figcaption></figure></div>
+<div class="step"><p>4、人员档案工号与排班表工号匹配（Vlookup），定位出未排班人员</p><figure class="shot"><img src="assets/img/p26.png" alt="操作步骤截图 p26" loading="lazy" data-zoom="assets/img/p26.png"><figcaption>操作步骤截图 · p26</figcaption></figure></div>
+<div class="step"><p>5、插入数据透视表，行设置为所属组织，值为工号计数项，筛选项为是否排班“否”，岗位为：保洁员、场站员、机动工等（保洁员、场站员、机动工为基本要求，其他根据项目要求勾选）</p><figure class="shot"><img src="assets/img/p27.png" alt="操作步骤截图 p27" loading="lazy" data-zoom="assets/img/p27.png"><figcaption>操作步骤截图 · p27</figcaption></figure></div>
+<div class="step"><p>6、将数据填入模版表中，说明原因并填写相应处理措施。</p><figure class="shot"><img src="assets/img/p28.png" alt="操作步骤截图 p28" loading="lazy" data-zoom="assets/img/p28.png"><figcaption>操作步骤截图 · p28</figcaption></figure></div></div></section></div>
+<div class="empty" id="empty">未找到匹配的检查项</div>
+</div><footer class="foot">资料来源：车辆硬件、点位及作业费用自查步骤解析.docx ／ 人员作业及费用异常提报表分析操作步骤-0611.docx</footer></main>
+</div>
+<div id="lightbox"><span id="close" style="position:absolute;top:18px;right:26px;color:#fff;font-size:30px;cursor:pointer">×</span><img src="" alt="放大查看"></div>
+<script>
+const box=document.getElementById('lightbox');
+document.addEventListener('click',e=>{const im=e.target.closest('img[data-zoom]');if(im){box.querySelector('img').src=im.dataset.zoom;box.style.display='flex';}else if(e.target===box||e.target.id==='close'){box.style.display='none';}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')box.style.display='none';});
+const input=document.getElementById('search');const chapters=[...document.querySelectorAll('.chapter')];const parts=[...document.querySelectorAll('.part')];
+input.addEventListener('input',()=>{const q=input.value.trim().toLowerCase();let n=0;chapters.forEach(c=>{const hit=!q||c.dataset.search.toLowerCase().includes(q)||c.textContent.toLowerCase().includes(q);c.style.display=hit?'':'none';if(hit)n++;});parts.forEach(p=>p.style.display=[...p.querySelectorAll('.chapter')].some(c=>c.style.display!=='none')?'':'none');document.getElementById('empty').style.display=n?'none':'block';});
+const links=[...document.querySelectorAll('.toc-link')];const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id));}})},{rootMargin:'-20% 0px -70% 0px'});chapters.forEach(c=>obs.observe(c));
+</script></body></html>
